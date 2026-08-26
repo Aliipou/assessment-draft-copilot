@@ -1,0 +1,771 @@
+{
+  "note-1-straightforward": {
+    "body": "Morning shift. Client awake and up before the trolley came round.\n\nNeeded help from one carer to get out of the bed and across into the chair, one person steadying at the hips, no hoist. Walked to the day room afterwards with the wheeled frame, no hands on, staff within arm's reach the whole way.\n\nManaged the top half of dressing alone. Carer put on the trousers and socks.\n\nAte the full portion at breakfast without any help, handled the cutlery fine, drank two cups of coffee. Appetite no different from the rest of the week and finished lunch as well.\n\nKnew the day of the week and named the day room when asked. Chatty all morning, laughing with the two others at the table.",
+    "result": {
+      "fields": [
+        {
+          "field_key": "mobility_indoors",
+          "state": "proposed",
+          "value": "independent",
+          "spans": [
+            {
+              "start": 187,
+              "end": 297,
+              "text": "Walked to the day room afterwards with the wheeled frame, no hands on, staff within arm's reach the whole way.",
+              "value": "independent"
+            }
+          ]
+        },
+        {
+          "field_key": "transfer_bed_chair",
+          "state": "proposed",
+          "value": "assistance",
+          "spans": [
+            {
+              "start": 67,
+              "end": 186,
+              "text": "Needed help from one carer to get out of the bed and across into the chair, one person steadying at the hips, no hoist.",
+              "value": "assistance"
+            }
+          ]
+        },
+        {
+          "field_key": "dressing",
+          "state": "proposed",
+          "value": "assistance",
+          "spans": [
+            {
+              "start": 299,
+              "end": 375,
+              "text": "Managed the top half of dressing alone. Carer put on the trousers and socks.",
+              "value": "assistance"
+            }
+          ]
+        },
+        {
+          "field_key": "eating",
+          "state": "proposed",
+          "value": "independent",
+          "spans": [
+            {
+              "start": 377,
+              "end": 480,
+              "text": "Ate the full portion at breakfast without any help, handled the cutlery fine, drank two cups of coffee.",
+              "value": "independent"
+            }
+          ]
+        },
+        {
+          "field_key": "orientation_time_place",
+          "state": "proposed",
+          "value": "oriented",
+          "spans": [
+            {
+              "start": 558,
+              "end": 617,
+              "text": "Knew the day of the week and named the day room when asked.",
+              "value": "oriented"
+            }
+          ]
+        },
+        {
+          "field_key": "mood_low_indicators",
+          "state": "proposed",
+          "value": "none",
+          "spans": [
+            {
+              "start": 618,
+              "end": 680,
+              "text": "Chatty all morning, laughing with the two others at the table.",
+              "value": "none"
+            }
+          ]
+        },
+        {
+          "field_key": "nutrition_intake_change",
+          "state": "proposed",
+          "value": "stable",
+          "spans": [
+            {
+              "start": 481,
+              "end": 556,
+              "text": "Appetite no different from the rest of the week and finished lunch as well.",
+              "value": "stable"
+            }
+          ]
+        },
+        {
+          "field_key": "falls_last_30_days",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        }
+      ],
+      "rejected": [],
+      "ledger": [
+        {
+          "field_key": "transfer_bed_chair",
+          "quote": "Needed help from one carer to get out of the bed and across into the chair, one person steadying at the hips, no hoist.",
+          "value": "assistance",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 67,
+            "end": 186,
+            "text": "Needed help from one carer to get out of the bed and across into the chair, one person steadying at the hips, no hoist.",
+            "value": "assistance"
+          }
+        },
+        {
+          "field_key": "mobility_indoors",
+          "quote": "Walked to the day room afterwards with the wheeled frame, no hands on, staff within arm's reach the whole way.",
+          "value": "independent",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 187,
+            "end": 297,
+            "text": "Walked to the day room afterwards with the wheeled frame, no hands on, staff within arm's reach the whole way.",
+            "value": "independent"
+          }
+        },
+        {
+          "field_key": "dressing",
+          "quote": "Managed the top half of dressing alone. Carer put on the trousers and socks.",
+          "value": "assistance",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 299,
+            "end": 375,
+            "text": "Managed the top half of dressing alone. Carer put on the trousers and socks.",
+            "value": "assistance"
+          }
+        },
+        {
+          "field_key": "eating",
+          "quote": "Ate the full portion at breakfast without any help, handled the cutlery fine, drank two cups of coffee.",
+          "value": "independent",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 377,
+            "end": 480,
+            "text": "Ate the full portion at breakfast without any help, handled the cutlery fine, drank two cups of coffee.",
+            "value": "independent"
+          }
+        },
+        {
+          "field_key": "orientation_time_place",
+          "quote": "Knew the day of the week and named the day room when asked.",
+          "value": "oriented",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 558,
+            "end": 617,
+            "text": "Knew the day of the week and named the day room when asked.",
+            "value": "oriented"
+          }
+        },
+        {
+          "field_key": "mood_low_indicators",
+          "quote": "Chatty all morning, laughing with the two others at the table.",
+          "value": "none",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 618,
+            "end": 680,
+            "text": "Chatty all morning, laughing with the two others at the table.",
+            "value": "none"
+          }
+        },
+        {
+          "field_key": "nutrition_intake_change",
+          "quote": "Appetite no different from the rest of the week and finished lunch as well.",
+          "value": "stable",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 481,
+            "end": 556,
+            "text": "Appetite no different from the rest of the week and finished lunch as well.",
+            "value": "stable"
+          }
+        }
+      ]
+    },
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v2",
+    "latency_ms": 3450,
+    "raw": "{\"candidates\":[{\"field_key\":\"transfer_bed_chair\",\"value\":\"assistance\",\"quote\":\"Needed help from one carer to get out of the bed and across into the chair, one person steadying at the hips, no hoist.\"},{\"field_key\":\"mobility_indoors\",\"value\":\"independent\",\"quote\":\"Walked to the day room afterwards with the wheeled frame, no hands on, staff within arm's reach the whole way.\"},{\"field_key\":\"dressing\",\"value\":\"assistance\",\"quote\":\"Managed the top half of dressing alone. Carer put on the trousers and socks.\"},{\"field_key\":\"eating\",\"value\":\"independent\",\"quote\":\"Ate the full portion at breakfast without any help, handled the cutlery fine, drank two cups of coffee.\"},{\"field_key\":\"orientation_time_place\",\"value\":\"oriented\",\"quote\":\"Knew the day of the week and named the day room when asked.\"},{\"field_key\":\"mood_low_indicators\",\"value\":\"none\",\"quote\":\"Chatty all morning, laughing with the two others at the table.\"},{\"field_key\":\"nutrition_intake_change\",\"value\":\"stable\",\"quote\":\"Appetite no different from the rest of the week and finished lunch as well.\"}]}"
+  },
+  "note-2-finnish-night": {
+    "body": "Yövuoro. Asiakas heräsi kahdesti yön aikana, molemmilla kerroilla wc-käynnin vuoksi.\n\nSiirtyi vuoteesta pyörätuoliin yhden hoitajan avustamana, nousu sujui rauhallisesti eikä kipua ilmennyt. Käytävällä asiakas liikkui rollaattorin kanssa ja hoitaja käveli vieressä koko matkan.\n\nYöpalan asiakas jätti melkein kokonaan syömättä. Ruokahalu on ollut selvästi heikompi koko viikon ja iltapalat ovat jääneet puolikkaiksi.\n\nKello kolmen aikaan asiakas kysyi toistuvasti, onko nyt aamu ja missä hänen oma keittiönsä on. Rauhoittui, kun yövalo sytytettiin, ja nukkui aamuyöstä noin kaksi tuntia yhtäjaksoisesti.\n\nPukeutumisesta ei havaintoja tällä vuorolla. Mieliala vaikutti tasaiselta, ei itkuisuutta. Kaatumisia ei tämän vuoron aikana.",
+    "result": {
+      "fields": [
+        {
+          "field_key": "mobility_indoors",
+          "state": "proposed",
+          "value": "supervision",
+          "spans": [
+            {
+              "start": 191,
+              "end": 277,
+              "text": "Käytävällä asiakas liikkui rollaattorin kanssa ja hoitaja käveli vieressä koko matkan.",
+              "value": "supervision"
+            }
+          ]
+        },
+        {
+          "field_key": "transfer_bed_chair",
+          "state": "proposed",
+          "value": "assistance",
+          "spans": [
+            {
+              "start": 86,
+              "end": 190,
+              "text": "Siirtyi vuoteesta pyörätuoliin yhden hoitajan avustamana, nousu sujui rauhallisesti eikä kipua ilmennyt.",
+              "value": "assistance"
+            }
+          ]
+        },
+        {
+          "field_key": "dressing",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "eating",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "orientation_time_place",
+          "state": "proposed",
+          "value": "disoriented",
+          "spans": [
+            {
+              "start": 418,
+              "end": 512,
+              "text": "Kello kolmen aikaan asiakas kysyi toistuvasti, onko nyt aamu ja missä hänen oma keittiönsä on.",
+              "value": "disoriented"
+            }
+          ]
+        },
+        {
+          "field_key": "mood_low_indicators",
+          "state": "proposed",
+          "value": "none",
+          "spans": [
+            {
+              "start": 650,
+              "end": 695,
+              "text": "Mieliala vaikutti tasaiselta, ei itkuisuutta.",
+              "value": "none"
+            }
+          ]
+        },
+        {
+          "field_key": "nutrition_intake_change",
+          "state": "proposed",
+          "value": "reduced",
+          "spans": [
+            {
+              "start": 279,
+              "end": 327,
+              "text": "Yöpalan asiakas jätti melkein kokonaan syömättä.",
+              "value": "reduced"
+            }
+          ]
+        },
+        {
+          "field_key": "falls_last_30_days",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        }
+      ],
+      "rejected": [],
+      "ledger": [
+        {
+          "field_key": "mobility_indoors",
+          "quote": "Käytävällä asiakas liikkui rollaattorin kanssa ja hoitaja käveli vieressä koko matkan.",
+          "value": "supervision",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 191,
+            "end": 277,
+            "text": "Käytävällä asiakas liikkui rollaattorin kanssa ja hoitaja käveli vieressä koko matkan.",
+            "value": "supervision"
+          }
+        },
+        {
+          "field_key": "transfer_bed_chair",
+          "quote": "Siirtyi vuoteesta pyörätuoliin yhden hoitajan avustamana, nousu sujui rauhallisesti eikä kipua ilmennyt.",
+          "value": "assistance",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 86,
+            "end": 190,
+            "text": "Siirtyi vuoteesta pyörätuoliin yhden hoitajan avustamana, nousu sujui rauhallisesti eikä kipua ilmennyt.",
+            "value": "assistance"
+          }
+        },
+        {
+          "field_key": "orientation_time_place",
+          "quote": "Kello kolmen aikaan asiakas kysyi toistuvasti, onko nyt aamu ja missä hänen oma keittiönsä on.",
+          "value": "disoriented",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 418,
+            "end": 512,
+            "text": "Kello kolmen aikaan asiakas kysyi toistuvasti, onko nyt aamu ja missä hänen oma keittiönsä on.",
+            "value": "disoriented"
+          }
+        },
+        {
+          "field_key": "mood_low_indicators",
+          "quote": "Mieliala vaikutti tasaiselta, ei itkuisuutta.",
+          "value": "none",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 650,
+            "end": 695,
+            "text": "Mieliala vaikutti tasaiselta, ei itkuisuutta.",
+            "value": "none"
+          }
+        },
+        {
+          "field_key": "nutrition_intake_change",
+          "quote": "Yöpalan asiakas jätti melkein kokonaan syömättä.",
+          "value": "reduced",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 279,
+            "end": 327,
+            "text": "Yöpalan asiakas jätti melkein kokonaan syömättä.",
+            "value": "reduced"
+          }
+        }
+      ]
+    },
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v2",
+    "latency_ms": 4229,
+    "raw": "{\"candidates\":[{\"field_key\":\"mobility_indoors\",\"value\":\"supervision\",\"quote\":\"Käytävällä asiakas liikkui rollaattorin kanssa ja hoitaja käveli vieressä koko matkan.\"},{\"field_key\":\"transfer_bed_chair\",\"value\":\"assistance\",\"quote\":\"Siirtyi vuoteesta pyörätuoliin yhden hoitajan avustamana, nousu sujui rauhallisesti eikä kipua ilmennyt.\"},{\"field_key\":\"orientation_time_place\",\"value\":\"disoriented\",\"quote\":\"Kello kolmen aikaan asiakas kysyi toistuvasti, onko nyt aamu ja missä hänen oma keittiönsä on.\"},{\"field_key\":\"mood_low_indicators\",\"value\":\"none\",\"quote\":\"Mieliala vaikutti tasaiselta, ei itkuisuutta.\"},{\"field_key\":\"nutrition_intake_change\",\"value\":\"reduced\",\"quote\":\"Yöpalan asiakas jätti melkein kokonaan syömättä.\"}]}"
+  },
+  "note-3-hedged": {
+    "body": "Quiet shift, little to report.\n\nClient seemed a little unsteady on the way back from the day room, though the floor had just been mopped and it may well have been that. Got there fine either way.\n\nPossibly slightly less appetite than usual at lunch — left maybe a third, or it might have been a smaller portion to start with, hard to say from the trolley.\n\nMight have needed a hand getting out of the chair, or might just have been slow about it. I was at the other end of the room.\n\nSeemed a bit quieter than yesterday, but was up late watching the football, so that could be all it is. May have been a bit confused about the time when I looked in, though it was late and the corridor lights were off by then.\n\nDressed as far as I saw. Nothing else.",
+    "result": {
+      "fields": [
+        {
+          "field_key": "mobility_indoors",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "transfer_bed_chair",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "dressing",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "eating",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "orientation_time_place",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "mood_low_indicators",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "nutrition_intake_change",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "falls_last_30_days",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        }
+      ],
+      "rejected": [],
+      "ledger": []
+    },
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v2",
+    "latency_ms": 1142,
+    "raw": "{\"candidates\":[]}"
+  },
+  "note-4-contradicts": {
+    "body": "Afternoon shift.\n\nClient walked to the bathroom unaided, no frame, steady the whole way. Back in the chair by half past two with the paper.\n\nLunch went down well. Full plate, no help needed with the cutlery, took the tablets with juice afterwards.\n\nRelative rang at three and spoke to the client on the ward phone for about ten minutes. Good call, client in fine form after it.\n\nA carer walked the client along the same corridor to the bathroom, with a hand under one arm the whole way there and back. In the chair again by four.\n\nDozed for a bit before tea. About half the sandwich. Knew where they were and asked after the physio by name.",
+    "result": {
+      "fields": [
+        {
+          "field_key": "mobility_indoors",
+          "state": "conflicting",
+          "value": null,
+          "spans": [
+            {
+              "start": 18,
+              "end": 88,
+              "text": "Client walked to the bathroom unaided, no frame, steady the whole way.",
+              "value": "independent"
+            },
+            {
+              "start": 379,
+              "end": 501,
+              "text": "A carer walked the client along the same corridor to the bathroom, with a hand under one arm the whole way there and back.",
+              "value": "assistance"
+            }
+          ]
+        },
+        {
+          "field_key": "transfer_bed_chair",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "dressing",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "eating",
+          "state": "proposed",
+          "value": "independent",
+          "spans": [
+            {
+              "start": 163,
+              "end": 206,
+              "text": "Full plate, no help needed with the cutlery",
+              "value": "independent"
+            }
+          ]
+        },
+        {
+          "field_key": "orientation_time_place",
+          "state": "proposed",
+          "value": "oriented",
+          "spans": [
+            {
+              "start": 584,
+              "end": 640,
+              "text": "Knew where they were and asked after the physio by name.",
+              "value": "oriented"
+            }
+          ]
+        },
+        {
+          "field_key": "mood_low_indicators",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "nutrition_intake_change",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "falls_last_30_days",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        }
+      ],
+      "rejected": [],
+      "ledger": [
+        {
+          "field_key": "mobility_indoors",
+          "quote": "Client walked to the bathroom unaided, no frame, steady the whole way.",
+          "value": "independent",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 18,
+            "end": 88,
+            "text": "Client walked to the bathroom unaided, no frame, steady the whole way.",
+            "value": "independent"
+          }
+        },
+        {
+          "field_key": "mobility_indoors",
+          "quote": "A carer walked the client along the same corridor to the bathroom, with a hand under one arm the whole way there and back.",
+          "value": "assistance",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 379,
+            "end": 501,
+            "text": "A carer walked the client along the same corridor to the bathroom, with a hand under one arm the whole way there and back.",
+            "value": "assistance"
+          }
+        },
+        {
+          "field_key": "eating",
+          "quote": "Full plate, no help needed with the cutlery",
+          "value": "independent",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 163,
+            "end": 206,
+            "text": "Full plate, no help needed with the cutlery",
+            "value": "independent"
+          }
+        },
+        {
+          "field_key": "orientation_time_place",
+          "quote": "Knew where they were and asked after the physio by name.",
+          "value": "oriented",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 584,
+            "end": 640,
+            "text": "Knew where they were and asked after the physio by name.",
+            "value": "oriented"
+          }
+        }
+      ]
+    },
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v2",
+    "latency_ms": 8617,
+    "raw": "{\"candidates\":[{\"field_key\":\"mobility_indoors\",\"value\":\"independent\",\"quote\":\"Client walked to the bathroom unaided, no frame, steady the whole way.\"},{\"field_key\":\"mobility_indoors\",\"value\":\"assistance\",\"quote\":\"A carer walked the client along the same corridor to the bathroom, with a hand under one arm the whole way there and back.\"},{\"field_key\":\"eating\",\"value\":\"independent\",\"quote\":\"Full plate, no help needed with the cutlery\"},{\"field_key\":\"orientation_time_place\",\"value\":\"oriented\",\"quote\":\"Knew where they were and asked after the physio by name.\"}]}"
+  },
+  "note-5-off-topic": {
+    "body": "Window latch in the day room is broken. The catch on the left-hand pane has sheared off, so the window will not sit shut and it bangs in any wind. Taped it closed for now and put a line on the whiteboard.\n\nRang maintenance at ten past eleven. They logged it and said someone would come out tomorrow morning. Reference number is in the diary on the desk.\n\nA visitor turned up at half nine asking for the day room. They had the wrong afternoon, the booking is for Thursday. Showed them back to reception and they said they would come again then.",
+    "result": {
+      "fields": [
+        {
+          "field_key": "mobility_indoors",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "transfer_bed_chair",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "dressing",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "eating",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "orientation_time_place",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "mood_low_indicators",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "nutrition_intake_change",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "falls_last_30_days",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        }
+      ],
+      "rejected": [],
+      "ledger": []
+    },
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v2",
+    "latency_ms": 759,
+    "raw": "{\"candidates\":[]}"
+  },
+  "note-6-long-rambling": {
+    "body": "Handover, late shift into night. Long one, sorry.\n\nThe heating in the west corridor is still not right. Radiators at the far end are barely warm and the thermostat by the linen cupboard is reading eighteen. Logged it again, third time this month. Estates say they will look at the valve when they are next in. Extra blankets out of the store cupboard in the meantime, everyone on that side has one.\n\nNew agency carer on tonight, first shift with us. Showed her the key codes, the fire panel and where the incident book lives. She is fine but double check anything to do with the trolley, she has not used this model before and the lower drawer sticks.\n\nPharmacy delivery did not arrive. Chased it twice. The driver is apparently doing two rounds tonight and we are on the second. The morning box is complete so nothing is missed before eight. Left a note for the early shift to check the fridge items first thing rather than assume.\n\nClient needed help from one carer to get from the bed across into the chair after the afternoon rest, one person taking the weight at the elbow. Walked to the dining room afterwards with the frame and a carer alongside, slow but no wobble. Left most of the dinner, potatoes untouched, about a third of the fish. Third day now of finishing less than half of what goes in front of them and the appetite has clearly dropped off since the weekend.\n\nSlid off the edge of the chair in the day room just before six and ended up sitting on the floor. No injury, checked over, back in the chair inside a couple of minutes, no complaints of pain since. This is the second fall this month.\n\nThe daughter rang about half seven. Wants to know about the weekend visit and whether the family can bring the dog in with them. Told her someone will ring her back tomorrow, her number is on the pad by the phone. She also asked about the laundry, two cardigans have gone missing. I have been through the labelling in the laundry room and will chase it in the morning.\n\nBins were not collected on the west side again. Rang the number on the sheet, no answer after six, so that is one for tomorrow as well.\n\nNothing else outstanding. The bed rail in room four still needs looking at by maintenance and it is on the same job number as the window latch, so whoever comes out for one can do both.",
+    "result": {
+      "fields": [
+        {
+          "field_key": "mobility_indoors",
+          "state": "proposed",
+          "value": "assistance",
+          "spans": [
+            {
+              "start": 1079,
+              "end": 1173,
+              "text": "Walked to the dining room afterwards with the frame and a carer alongside, slow but no wobble.",
+              "value": "assistance"
+            }
+          ]
+        },
+        {
+          "field_key": "transfer_bed_chair",
+          "state": "proposed",
+          "value": "assistance",
+          "spans": [
+            {
+              "start": 934,
+              "end": 1078,
+              "text": "Client needed help from one carer to get from the bed across into the chair after the afternoon rest, one person taking the weight at the elbow.",
+              "value": "assistance"
+            }
+          ]
+        },
+        {
+          "field_key": "dressing",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "eating",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "orientation_time_place",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "mood_low_indicators",
+          "state": "insufficient_evidence",
+          "value": null,
+          "spans": []
+        },
+        {
+          "field_key": "nutrition_intake_change",
+          "state": "proposed",
+          "value": "reduced",
+          "spans": [
+            {
+              "start": 1246,
+              "end": 1377,
+              "text": "Third day now of finishing less than half of what goes in front of them and the appetite has clearly dropped off since the weekend.",
+              "value": "reduced"
+            }
+          ]
+        },
+        {
+          "field_key": "falls_last_30_days",
+          "state": "proposed",
+          "value": "2",
+          "spans": [
+            {
+              "start": 1577,
+              "end": 1612,
+              "text": "This is the second fall this month.",
+              "value": "2"
+            }
+          ]
+        }
+      ],
+      "rejected": [],
+      "ledger": [
+        {
+          "field_key": "mobility_indoors",
+          "quote": "Walked to the dining room afterwards with the frame and a carer alongside, slow but no wobble.",
+          "value": "assistance",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 1079,
+            "end": 1173,
+            "text": "Walked to the dining room afterwards with the frame and a carer alongside, slow but no wobble.",
+            "value": "assistance"
+          }
+        },
+        {
+          "field_key": "transfer_bed_chair",
+          "quote": "Client needed help from one carer to get from the bed across into the chair after the afternoon rest, one person taking the weight at the elbow.",
+          "value": "assistance",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 934,
+            "end": 1078,
+            "text": "Client needed help from one carer to get from the bed across into the chair after the afternoon rest, one person taking the weight at the elbow.",
+            "value": "assistance"
+          }
+        },
+        {
+          "field_key": "nutrition_intake_change",
+          "quote": "Third day now of finishing less than half of what goes in front of them and the appetite has clearly dropped off since the weekend.",
+          "value": "reduced",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 1246,
+            "end": 1377,
+            "text": "Third day now of finishing less than half of what goes in front of them and the appetite has clearly dropped off since the weekend.",
+            "value": "reduced"
+          }
+        },
+        {
+          "field_key": "falls_last_30_days",
+          "quote": "This is the second fall this month.",
+          "value": "2",
+          "verdict": "accepted",
+          "reason": null,
+          "span": {
+            "start": 1577,
+            "end": 1612,
+            "text": "This is the second fall this month.",
+            "value": "2"
+          }
+        }
+      ]
+    },
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v2",
+    "latency_ms": 25993,
+    "raw": "{\"candidates\":[{\"field_key\":\"mobility_indoors\",\"value\":\"assistance\",\"quote\":\"Walked to the dining room afterwards with the frame and a carer alongside, slow but no wobble.\"},{\"field_key\":\"transfer_bed_chair\",\"value\":\"assistance\",\"quote\":\"Client needed help from one carer to get from the bed across into the chair after the afternoon rest, one person taking the weight at the elbow.\"},{\"field_key\":\"nutrition_intake_change\",\"value\":\"reduced\",\"quote\":\"Third day now of finishing less than half of what goes in front of them and the appetite has clearly dropped off since the weekend.\"},{\"field_key\":\"falls_last_30_days\",\"value\":\"2\",\"quote\":\"This is the second fall this month.\"}]}"
+  }
+}
