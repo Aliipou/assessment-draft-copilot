@@ -343,7 +343,7 @@ export default function Workbench({ notes }: { notes: readonly SeedNote[] }) {
                   className={`rounded-[3px] border px-2.5 py-1.5 font-sans text-[12px] leading-none transition-colors duration-[120ms] cursor-pointer ${
                     on
                       ? "border-[var(--ink)] bg-[var(--ink)] text-[var(--paper)]"
-                      : "border-[var(--rule)] text-[var(--ink)] hover:bg-[color-mix(in_srgb,var(--ink)_7%,transparent)]"
+                      : "border-[var(--rule-strong)] text-[var(--ink)] hover:bg-[color-mix(in_srgb,var(--ink)_7%,transparent)]"
                   }`}
                 >
                   {note.label}
@@ -363,7 +363,7 @@ export default function Workbench({ notes }: { notes: readonly SeedNote[] }) {
               maxLength={MAX_CHARS}
               aria-label="Paste a note"
               placeholder="Or paste a note here…"
-              className="mt-1.5 w-full resize-y rounded-[3px] border border-[var(--rule)] bg-[color-mix(in_srgb,var(--paper)_50%,#fff)] px-2.5 py-2 font-serif text-[15px] leading-relaxed text-[var(--ink)]"
+              className="mt-1.5 w-full resize-y rounded-[3px] border border-[var(--rule-strong)] bg-[color-mix(in_srgb,var(--paper)_50%,#fff)] px-2.5 py-2 font-serif text-[15px] leading-relaxed text-[var(--ink)]"
             />
             <div className="mt-1.5 flex items-center justify-between gap-3">
               <span className="font-mono text-[11px] text-[var(--muted)]">

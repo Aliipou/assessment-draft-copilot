@@ -41,8 +41,26 @@ export default function Rail({
 }: Props) {
   const byKey = new Map(fields.map((f) => [f.field_key, f]));
 
+  // Announced to assistive technology when a draft lands. Sighted users get the
+  // same information from the cards and the counter; without this a screen
+  // reader user is told nothing at all when the rail re-renders.
+  const proposed = fields.filter((f) => f.state === "proposed").length;
+  const conflicting = fields.filter((f) => f.state === "conflicting").length;
+  const empty = fields.filter(
+    (f) => f.state === "insufficient_evidence",
+  ).length;
+  const summary =
+    provenance === null
+      ? ""
+      : `Draft ready. ${proposed} field${proposed === 1 ? "" : "s"} proposed, ` +
+        `${conflicting} conflicting, ${empty} with no evidence in this note.`;
+
   return (
-    <aside aria-label="Drafted fields" className="min-w-0">
+    <aside aria-label="Drafted fields" aria-busy={loading} className="min-w-0">
+      <p role="status" aria-live="polite" className="sr-only">
+        {loading ? "Reading the note and locating evidence." : summary}
+      </p>
+
       <header className="border-b border-[var(--rule)] pb-2">
         <h2 className="font-sans text-[13px] tracking-[0.02em] text-[var(--ink)]">
           Draft · {fields.length} fields

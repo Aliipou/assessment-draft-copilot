@@ -4,6 +4,14 @@ import Workbench from "@/components/Workbench";
 export default function Home() {
   return (
     <>
+      {/* Bypass block (WCAG 2.4.1). Visible only once it takes focus. */}
+      <a
+        href="#note-reader"
+        className="sr-only focus-visible:not-sr-only focus-visible:absolute focus-visible:left-4 focus-visible:top-4 focus-visible:z-50 focus-visible:rounded-[3px] focus-visible:border focus-visible:border-[var(--ink)] focus-visible:bg-[var(--paper)] focus-visible:px-3 focus-visible:py-2 focus-visible:font-sans focus-visible:text-[13px]"
+      >
+        Skip to the note reader
+      </a>
+
       <header className="border-b border-[var(--rule)]">
         <div className="mx-auto flex w-full max-w-[1240px] flex-wrap items-start justify-between gap-x-4 gap-y-2 px-5 py-3">
           <div>
@@ -28,7 +36,7 @@ export default function Home() {
         </div>
       </header>
 
-      <main className="flex flex-1 flex-col">
+      <main id="note-reader" tabIndex={-1} className="flex flex-1 flex-col">
         <Workbench notes={SEED_NOTES} />
       </main>
     </>

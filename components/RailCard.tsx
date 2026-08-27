@@ -21,12 +21,12 @@ type Props = {
 };
 
 const BTN =
-  "font-sans text-[12px] leading-none px-2.5 py-1.5 rounded-[3px] border border-[var(--rule)] " +
+  "font-sans text-[12px] leading-none px-2.5 py-1.5 rounded-[3px] border border-[var(--rule-strong)] " +
   "bg-transparent text-[var(--ink)] hover:bg-[color-mix(in_srgb,var(--ink)_7%,transparent)] " +
   "transition-colors duration-[120ms] cursor-pointer";
 
 const SELECT =
-  "font-mono text-[13px] w-full rounded-[3px] border border-[var(--rule)] " +
+  "font-mono text-[13px] w-full rounded-[3px] border border-[var(--rule-strong)] " +
   "bg-[color-mix(in_srgb,var(--paper)_60%,#fff)] text-[var(--ink)] px-2 py-1.5";
 
 /** Small mono label used for field keys, values and reasons. */
@@ -206,7 +206,7 @@ export default function RailCard({
                 <label
                   key={value}
                   htmlFor={id}
-                  className="mt-1.5 flex gap-2 cursor-pointer rounded-[3px] border border-[var(--rule)] p-2"
+                  className="mt-1.5 flex gap-2 cursor-pointer rounded-[3px] border border-[var(--rule-strong)] p-2"
                   style={
                     checked
                       ? { borderColor: color }

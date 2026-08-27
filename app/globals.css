@@ -5,14 +5,23 @@
    field. Nothing else is coloured. No dark mode — this is a document, on paper.
    -------------------------------------------------------------------------- */
 
+/*
+ * Every value below is checked against --paper. Text tokens clear 4.5:1
+ * (WCAG 2.2 AA, 1.4.3); tokens that draw the boundary of a control clear 3:1
+ * (1.4.11). --muted was #6b7a72 at 4.16 and --uncertain was #b4762a at 3.47:
+ * both read fine and both failed at the size they are actually used, which is
+ * 10-13px. They are darkened here only as far as compliance requires, so the
+ * ochre is still ochre.
+ */
 :root {
-  --paper: #f4f6f4;
-  --ink: #17211d;
-  --rule: #d3dbd4;
-  --evidence: #2f6f5e;
-  --uncertain: #b4762a;
-  --conflict: #8c3a3a;
-  --muted: #6b7a72;
+  --paper: #f4f6f4; /* background */
+  --ink: #17211d; /* 15.20:1 */
+  --rule: #d3dbd4; /* hairline, decorative only — never a control boundary */
+  --rule-strong: #7f8d84; /* 3.20:1 — borders of selects and other controls */
+  --evidence: #2f6f5e; /* 5.44:1 — proposed */
+  --uncertain: #8e5a1c; /* 5.33:1 — insufficient evidence */
+  --conflict: #8c3a3a; /* 6.95:1 — conflicting */
+  --muted: #5e6d65; /* 5.02:1 — metadata, field keys, reject reasons */
 }
 
 @theme inline {

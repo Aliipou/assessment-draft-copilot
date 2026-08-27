@@ -28,10 +28,36 @@ const machine = IBM_Plex_Mono({
   display: "swap",
 });
 
+const SITE = "https://assessment-draft-copilot.vercel.app";
+
+const DESCRIPTION =
+  "Drafts assessment fields from a care note and underlines the exact text each value came from. " +
+  "Prototype, not an interRAI product, no real patient data.";
+
 export const metadata: Metadata = {
-  title: "Assessment draft copilot",
-  description:
-    "Drafts assessment fields from a care note and underlines the exact text each value came from. Prototype, not an interRAI product, no real patient data.",
+  metadataBase: new URL(SITE),
+  title: {
+    default: "Assessment draft copilot",
+    template: "%s · Assessment draft copilot",
+  },
+  description: DESCRIPTION,
+  applicationName: "Assessment draft copilot",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: SITE,
+    siteName: "Assessment draft copilot",
+    title: "Assessment draft copilot",
+    description: DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Assessment draft copilot",
+    description: DESCRIPTION,
+  },
+  // A prototype holding invented clinical schema has no business ranking for
+  // care-assessment queries. It is public to be read from a link, not found.
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
