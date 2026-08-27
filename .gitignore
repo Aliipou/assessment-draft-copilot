@@ -44,3 +44,5 @@ next-env.d.ts
 # .NET build output
 dotnet/**/bin/
 dotnet/**/obj/
+
+.vercel

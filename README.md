@@ -4,7 +4,7 @@ A prototype that turns a free-text clinical shift note into a structured care-as
 where the language model is never permitted to state a value — only to point at the words in the
 note that a clinician should look at.
 
-**Live demo:** <URL>
+**Live demo:** https://assessment-draft-copilot.vercel.app
 **Built in:** one evening, August 2026
 
 ---
