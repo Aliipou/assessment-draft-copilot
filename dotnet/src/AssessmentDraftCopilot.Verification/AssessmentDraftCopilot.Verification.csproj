@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnforceCodeStyleInBuild>false</EnforceCodeStyleInBuild>
+    <RootNamespace>AssessmentDraftCopilot.Verification</RootNamespace>
+    <AssemblyName>AssessmentDraftCopilot.Verification</AssemblyName>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <!--
+    Deliberately empty: this project has ZERO package references. The verification
+    layer is a pure function over strings, so it needs nothing but the BCL. That is
+    the point of the project, not an accident of it.
+  -->
+
+</Project>
