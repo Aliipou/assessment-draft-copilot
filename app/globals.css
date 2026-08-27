@@ -1,26 +1,152 @@
 @import "tailwindcss";
 
+/* --------------------------------------------------------------------------
+   Tokens. Colour carries exactly one meaning here: the epistemic state of a
+   field. Nothing else is coloured. No dark mode — this is a document, on paper.
+   -------------------------------------------------------------------------- */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --paper: #f4f6f4;
+  --ink: #17211d;
+  --rule: #d3dbd4;
+  --evidence: #2f6f5e;
+  --uncertain: #b4762a;
+  --conflict: #8c3a3a;
+  --muted: #6b7a72;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --font-sans: var(--font-ui), ui-sans-serif, system-ui, "Segoe UI", Helvetica,
+    Arial, sans-serif;
+  --font-serif: var(--font-note), ui-serif, Georgia, "Times New Roman", serif;
+  --font-mono: var(--font-machine), ui-monospace, "SFMono-Regular", Menlo,
+    Consolas, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  color-scheme: light;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Visible keyboard focus on everything. Never outline: none. */
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   The note body — the human's voice.
+   -------------------------------------------------------------------------- */
+
+.note-prose {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.65;
+  max-width: 62ch;
+}
+
+.note-prose p {
+  white-space: pre-line;
+}
+
+.note-prose p + p {
+  margin-top: 1.15em;
+}
+
+/* --------------------------------------------------------------------------
+   Evidence marks. The underline is painted as a background image so it can be
+   drawn left to right, and so its weight is independent of the text metrics.
+   --u  = state colour, set inline per mark.
+   -------------------------------------------------------------------------- */
+
+.mark {
+  color: inherit;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  padding-bottom: 3px;
+  cursor: default;
+  transition: background-color 120ms ease;
+}
+
+/* proposed: 1px solid */
+.mark-1 {
+  background-image: linear-gradient(var(--u), var(--u));
+  background-position: 0 100%;
+  background-size: 100% 1px;
+}
+
+/* conflicting: 2px double — two hairlines with a gap between them */
+.mark-2 {
+  background-image: linear-gradient(var(--u), var(--u)),
+    linear-gradient(var(--u), var(--u));
+  background-position: 0 100%, 0 calc(100% - 3px);
+  background-size: 100% 1px, 100% 1px;
+}
+
+.mark:hover,
+.mark[data-active="true"] {
+  background-color: color-mix(in srgb, var(--u) 15%, transparent);
+}
+
+/* --------------------------------------------------------------------------
+   Motion. One orchestrated moment: underlines draw in document order, each
+   rail card fades in as its underline completes. Everything else is instant.
+   -------------------------------------------------------------------------- */
+
+@keyframes draw-1 {
+  from {
+    background-size: 0% 1px;
+  }
+  to {
+    background-size: 100% 1px;
+  }
+}
+
+@keyframes draw-2 {
+  from {
+    background-size: 0% 1px, 0% 1px;
+  }
+  to {
+    background-size: 100% 1px, 100% 1px;
+  }
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.anim .mark-1 {
+  animation: draw-1 240ms linear backwards;
+}
+
+.anim .mark-2 {
+  animation: draw-2 240ms linear backwards;
+}
+
+.anim .rail-card {
+  animation: card-in 200ms ease-out backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim .mark-1,
+  .anim .mark-2,
+  .anim .rail-card {
+    animation: none;
+  }
+  .mark {
+    transition: none;
+  }
 }
